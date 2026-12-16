@@ -1,0 +1,50 @@
+{
+  "run_id": "e7f19ecb",
+  "started": "2026-12-16T10:14:55+03:00",
+  "question": "كم المدة لتقديم طلب استرداد بسبب التأخير؟",
+  "status": "answered",
+  "total_ms": 1499,
+  "total_tokens": 1337,
+  "steps": [
+    {
+      "step": "Input guard",
+      "result": "ok",
+      "ms": 0,
+      "reason": "",
+      "masked": []
+    },
+    {
+      "step": "Research Agent",
+      "result": "ok",
+      "ms": 93,
+      "tool": "search_policies",
+      "policies": [
+        "TRAIN-02",
+        "TRAIN-03",
+        "TRAIN-04"
+      ],
+      "dropped": []
+    },
+    {
+      "step": "Answer Agent",
+      "result": "ok",
+      "ms": 610,
+      "attempt": 1,
+      "tokens": 597
+    },
+    {
+      "step": "Review Agent",
+      "result": "ok",
+      "ms": 793,
+      "verdict": "approve",
+      "issues": [],
+      "tokens": 740
+    },
+    {
+      "step": "Fact check",
+      "result": "passed",
+      "ms": 2,
+      "issues": []
+    }
+  ]
+}

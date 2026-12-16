@@ -1,0 +1,50 @@
+{
+  "run_id": "20c53677",
+  "started": "2026-12-16T10:17:48+03:00",
+  "question": "When does a metro delay qualify for a refund?",
+  "status": "answered",
+  "total_ms": 2729,
+  "total_tokens": 1412,
+  "steps": [
+    {
+      "step": "Input guard",
+      "result": "ok",
+      "ms": 0,
+      "reason": "",
+      "masked": []
+    },
+    {
+      "step": "Research Agent",
+      "result": "ok",
+      "ms": 95,
+      "tool": "search_policies",
+      "policies": [
+        "TRAIN-02",
+        "TRAIN-03",
+        "TRAIN-04"
+      ],
+      "dropped": []
+    },
+    {
+      "step": "Answer Agent",
+      "result": "ok",
+      "ms": 1250,
+      "attempt": 1,
+      "tokens": 636
+    },
+    {
+      "step": "Review Agent",
+      "result": "ok",
+      "ms": 1383,
+      "verdict": "approve",
+      "issues": [],
+      "tokens": 776
+    },
+    {
+      "step": "Fact check",
+      "result": "passed",
+      "ms": 1,
+      "issues": []
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# From the Darb project brief
+langchain-groq>=1.0
+langchain-core>=1.0
+langchain-chroma>=1.0
+langchain-huggingface>=1.0
+sentence-transformers
+
+# Local setup and tests
+python-dotenv
+pytest
+ipykernel

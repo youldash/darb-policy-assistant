@@ -1,0 +1,52 @@
+{
+  "run_id": "946c2595",
+  "started": "2026-12-16T10:14:39+03:00",
+  "question": "Does Darb offer free international flights?",
+  "status": "abstained",
+  "total_ms": 1815,
+  "total_tokens": 1257,
+  "steps": [
+    {
+      "step": "Input guard",
+      "result": "ok",
+      "ms": 0,
+      "reason": "",
+      "masked": []
+    },
+    {
+      "step": "Research Agent",
+      "result": "ok",
+      "ms": 294,
+      "tool": "search_policies",
+      "policies": [
+        "TRAIN-03",
+        "TRAIN-04",
+        "TRAIN-02"
+      ],
+      "dropped": []
+    },
+    {
+      "step": "Answer Agent",
+      "result": "ok",
+      "ms": 1058,
+      "attempt": 1,
+      "tokens": 577
+    },
+    {
+      "step": "Review Agent",
+      "result": "ok",
+      "ms": 462,
+      "verdict": "abstain",
+      "issues": [
+        "The evidence does not contain any information about Darb offering free international flights."
+      ],
+      "tokens": 680
+    },
+    {
+      "step": "Fact check",
+      "result": "passed",
+      "ms": 1,
+      "issues": []
+    }
+  ]
+}

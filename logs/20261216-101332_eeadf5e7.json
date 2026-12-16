@@ -1,0 +1,50 @@
+{
+  "run_id": "eeadf5e7",
+  "started": "2026-12-16T10:13:32+03:00",
+  "question": "What are the conditions for a delay refund?",
+  "status": "answered",
+  "total_ms": 1635,
+  "total_tokens": 1455,
+  "steps": [
+    {
+      "step": "Input guard",
+      "result": "ok",
+      "ms": 3,
+      "reason": "",
+      "masked": []
+    },
+    {
+      "step": "Research Agent",
+      "result": "ok",
+      "ms": 52,
+      "tool": "search_policies",
+      "policies": [
+        "TRAIN-02",
+        "TRAIN-03",
+        "TRAIN-04"
+      ],
+      "dropped": []
+    },
+    {
+      "step": "Answer Agent",
+      "result": "ok",
+      "ms": 825,
+      "attempt": 1,
+      "tokens": 669
+    },
+    {
+      "step": "Review Agent",
+      "result": "ok",
+      "ms": 752,
+      "verdict": "approve",
+      "issues": [],
+      "tokens": 786
+    },
+    {
+      "step": "Fact check",
+      "result": "passed",
+      "ms": 2,
+      "issues": []
+    }
+  ]
+}

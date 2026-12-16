@@ -1,0 +1,50 @@
+{
+  "run_id": "90daa40c",
+  "started": "2026-12-16T10:13:49+03:00",
+  "question": "How much is a single bus ticket?",
+  "status": "answered",
+  "total_ms": 1518,
+  "total_tokens": 1146,
+  "steps": [
+    {
+      "step": "Input guard",
+      "result": "ok",
+      "ms": 0,
+      "reason": "",
+      "masked": []
+    },
+    {
+      "step": "Research Agent",
+      "result": "ok",
+      "ms": 56,
+      "tool": "search_policies",
+      "policies": [
+        "TRAIN-02",
+        "TRAIN-03",
+        "TRAIN-01"
+      ],
+      "dropped": []
+    },
+    {
+      "step": "Answer Agent",
+      "result": "ok",
+      "ms": 849,
+      "attempt": 1,
+      "tokens": 522
+    },
+    {
+      "step": "Review Agent",
+      "result": "ok",
+      "ms": 611,
+      "verdict": "approve",
+      "issues": [],
+      "tokens": 624
+    },
+    {
+      "step": "Fact check",
+      "result": "passed",
+      "ms": 0,
+      "issues": []
+    }
+  ]
+}
